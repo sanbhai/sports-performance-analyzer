@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    --background: 0.985 0 0;
+    --foreground: 0.12 0 0;
+    --card: 1 0 0;
+    --card-foreground: 0.12 0 0;
+    --popover: 1 0 0;
+    --popover-foreground: 0.12 0 0;
+    --primary: 0.45 0.18 250;
+    --primary-foreground: 0.985 0 0;
+    --secondary: 0.94 0 0;
+    --secondary-foreground: 0.2 0 0;
+    --muted: 0.96 0 0;
+    --muted-foreground: 0.5 0 0;
+    --accent: 0.94 0.05 250;
+    --accent-foreground: 0.35 0.15 250;
+    --destructive: 0.57 0.24 27;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.9 0 0;
+    --input: 0.88 0 0;
+    --ring: 0.45 0.18 250;
+    --chart-1: 0.45 0.18 250;
+    --chart-2: 0.55 0.15 160;
+    --chart-3: 0.65 0.2 30;
+    --chart-4: 0.5 0.18 300;
+    --chart-5: 0.6 0.18 200;
+    --sidebar: 1 0 0;
+    --sidebar-foreground: 0.12 0 0;
+    --sidebar-primary: 0.45 0.18 250;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.94 0.05 250;
+    --sidebar-accent-foreground: 0.35 0.15 250;
+    --sidebar-border: 0.9 0 0;
+    --sidebar-ring: 0.45 0.18 250;
+
+    --sport: oklch(0.45 0.18 250);
+    --sport-light: oklch(0.94 0.05 250);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .view-enter {
+    animation: viewEnter 0.22s ease-out forwards;
+  }
+
+  @keyframes viewEnter {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .result-pop {
+    animation: resultPop 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+
+  @keyframes resultPop {
+    from {
+      opacity: 0;
+      transform: scale(0.7);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
